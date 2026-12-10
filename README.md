@@ -71,6 +71,7 @@ Updated monthly. PRs welcome.
 
 ## Agent Tooling and Infrastructure
 
+- **[OLEG x402 Audit & DevTools Gateway](https://x402.fored.id)** - Keyless x402 v2.40 API & Streamable HTTP MCP server (316 Base/Polygon USDC routes, 627 MCP tools) for TLS, DNS, HTTP headers, Solidity, Docker & GitHub security audits, plus a free 10-second live site scanner at [fored.id/audit](https://fored.id/audit) ([GitHub](https://github.com/foredstudio/oleg-x402-tools)).
 - [AgentDock](https://github.com/agentdock/agentdock) - Framework for building and deploying production-ready AI agents.
 - [E2B](https://github.com/e2b-dev/e2b) - Cloud sandboxes for AI agents to run code securely.
 - [Firecrawl](https://github.com/mendableai/firecrawl) - Web scraping API built for LLMs that converts websites to clean markdown.
